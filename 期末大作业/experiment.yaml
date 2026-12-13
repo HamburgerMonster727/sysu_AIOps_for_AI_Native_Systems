@@ -1,0 +1,37 @@
+seed: 42
+db_path: "outputs/rag_ops.sqlite"
+
+embedding:
+  model_name: "BAAI/bge-small-zh-v1.5"
+  precision: "fp32"
+  normalize: true
+  similarity: "cosine_dot_l2norm"
+  cache_dir: "data/embeddings_cache"
+
+retrieval:
+  top_k: 5
+  float_atol: 1.0e-5
+  tie_breaker: "chunk_id_asc"
+  date_filter_enabled: true
+
+gpu_benchmark:
+  num_synthetic_docs: 100000
+  embed_dim: 512
+  top_k: 5
+  query_batches: [32, 128]
+  chunk_sizes: [4096, 16384]
+  memory_budget_mb: 128
+  warmup_runs: 2
+  timed_runs: 8
+
+llm:
+  model: "MiniMax-M4"
+  reasoning_effort: "medium"
+  temperature: 0.01
+  max_tokens: 1024
+  context_max_chars: 2000
+  active_prompt_version: "prompt_v2_strict"
+
+controlled_experiment:
+  question_id: "Q_C01_1"
+  repeat_runs: 3

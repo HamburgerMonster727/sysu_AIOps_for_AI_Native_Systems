@@ -1,0 +1,173 @@
+{
+  "gpu_name": "NVIDIA GeForce RTX 5060",
+  "torch_version": "2.11.0+cu128",
+  "small_corpus_verification": {
+    "num_questions": 24,
+    "top_k": 5,
+    "float_atol": 1e-05,
+    "indexes": {
+      "idx_v2": {
+        "num_chunks": 30,
+        "gpu_full_vs_cpu_exact": {
+          "exact_id_order_match": true,
+          "set_overlap_rate": 1.0,
+          "max_abs_score_diff": 1.7881393432617188e-07,
+          "within_float_atol": true,
+          "float_atol": 1e-05
+        },
+        "gpu_chunked_vs_cpu_exact": {
+          "exact_id_order_match": true,
+          "set_overlap_rate": 1.0,
+          "max_abs_score_diff": 1.7881393432617188e-07,
+          "within_float_atol": true,
+          "float_atol": 1e-05
+        },
+        "date_filter_violations": 0,
+        "recall_at_k_hits": 24,
+        "recall_at_k_rate": 1.0
+      },
+      "idx_v1": {
+        "num_chunks": 24,
+        "gpu_full_vs_cpu_exact": {
+          "exact_id_order_match": true,
+          "set_overlap_rate": 1.0,
+          "max_abs_score_diff": 1.7881393432617188e-07,
+          "within_float_atol": true,
+          "float_atol": 1e-05
+        },
+        "gpu_chunked_vs_cpu_exact": {
+          "exact_id_order_match": true,
+          "set_overlap_rate": 1.0,
+          "max_abs_score_diff": 1.7881393432617188e-07,
+          "within_float_atol": true,
+          "float_atol": 1e-05
+        },
+        "date_filter_violations": 0,
+        "recall_at_k_hits": 14,
+        "recall_at_k_rate": 0.5833
+      }
+    }
+  },
+  "large_scale_benchmark": [
+    {
+      "method": "gpu_full_matrix",
+      "num_docs": 100000,
+      "embed_dim": 512,
+      "query_batch": 32,
+      "chunk_size": 100000,
+      "memory_budget_mb": "unbounded",
+      "est_score_matrix_mb_dec": 12.8,
+      "vector_storage_mb_dec": 204.8,
+      "peak_vram_mb_dec": 247.96,
+      "avg_h2d_ms": 55.537,
+      "avg_compute_ms": 2.528,
+      "avg_merge_ms": 0.0,
+      "avg_e2e_ms": 58.354,
+      "p95_e2e_ms": 68.967,
+      "qps": 548.4,
+      "topk_exact_match": true,
+      "topk_set_overlap": 1.0,
+      "max_abs_score_diff": 0.0
+    },
+    {
+      "method": "gpu_chunked_topk",
+      "num_docs": 100000,
+      "embed_dim": 512,
+      "query_batch": 32,
+      "chunk_size": 4096,
+      "memory_budget_mb": 128.0,
+      "est_score_matrix_mb_dec": 0.52,
+      "vector_storage_mb_dec": 204.8,
+      "peak_vram_mb_dec": 19.37,
+      "avg_h2d_ms": 59.245,
+      "avg_compute_ms": 9.602,
+      "avg_merge_ms": 3.312,
+      "avg_e2e_ms": 72.558,
+      "p95_e2e_ms": 80.043,
+      "qps": 441.0,
+      "topk_exact_match": true,
+      "topk_set_overlap": 1.0,
+      "max_abs_score_diff": 1.8e-07
+    },
+    {
+      "method": "gpu_chunked_topk",
+      "num_docs": 100000,
+      "embed_dim": 512,
+      "query_batch": 32,
+      "chunk_size": 16384,
+      "memory_budget_mb": 128.0,
+      "est_score_matrix_mb_dec": 2.1,
+      "vector_storage_mb_dec": 204.8,
+      "peak_vram_mb_dec": 48.57,
+      "avg_h2d_ms": 49.867,
+      "avg_compute_ms": 4.617,
+      "avg_merge_ms": 0.828,
+      "avg_e2e_ms": 55.573,
+      "p95_e2e_ms": 65.875,
+      "qps": 575.8,
+      "topk_exact_match": true,
+      "topk_set_overlap": 1.0,
+      "max_abs_score_diff": 0.0
+    },
+    {
+      "method": "gpu_full_matrix",
+      "num_docs": 100000,
+      "embed_dim": 512,
+      "query_batch": 128,
+      "chunk_size": 100000,
+      "memory_budget_mb": "unbounded",
+      "est_score_matrix_mb_dec": 51.2,
+      "vector_storage_mb_dec": 204.8,
+      "peak_vram_mb_dec": 344.15,
+      "avg_h2d_ms": 54.873,
+      "avg_compute_ms": 5.395,
+      "avg_merge_ms": 0.0,
+      "avg_e2e_ms": 60.567,
+      "p95_e2e_ms": 68.774,
+      "qps": 2113.4,
+      "topk_exact_match": true,
+      "topk_set_overlap": 1.0,
+      "max_abs_score_diff": 0.0
+    },
+    {
+      "method": "gpu_chunked_topk",
+      "num_docs": 100000,
+      "embed_dim": 512,
+      "query_batch": 128,
+      "chunk_size": 4096,
+      "memory_budget_mb": 128.0,
+      "est_score_matrix_mb_dec": 2.1,
+      "vector_storage_mb_dec": 204.8,
+      "peak_vram_mb_dec": 23.52,
+      "avg_h2d_ms": 49.114,
+      "avg_compute_ms": 8.264,
+      "avg_merge_ms": 2.843,
+      "avg_e2e_ms": 60.572,
+      "p95_e2e_ms": 63.795,
+      "qps": 2113.2,
+      "topk_exact_match": true,
+      "topk_set_overlap": 1.0,
+      "max_abs_score_diff": 1.5e-07
+    },
+    {
+      "method": "gpu_chunked_topk",
+      "num_docs": 100000,
+      "embed_dim": 512,
+      "query_batch": 128,
+      "chunk_size": 16384,
+      "memory_budget_mb": 128.0,
+      "est_score_matrix_mb_dec": 8.39,
+      "vector_storage_mb_dec": 204.8,
+      "peak_vram_mb_dec": 64.52,
+      "avg_h2d_ms": 45.488,
+      "avg_compute_ms": 5.282,
+      "avg_merge_ms": 0.782,
+      "avg_e2e_ms": 51.772,
+      "p95_e2e_ms": 54.509,
+      "qps": 2472.4,
+      "topk_exact_match": true,
+      "topk_set_overlap": 1.0,
+      "max_abs_score_diff": 1.5e-07
+    }
+  ]
+}

@@ -1,0 +1,382 @@
+[
+  {
+    "request_id": "req_dev_normal_Q_C01_1_b5f4fb",
+    "run_id": "dev_normal",
+    "question_id": "Q_C01_1",
+    "clause_group": "C01",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C01_2_504670",
+    "run_id": "dev_normal",
+    "question_id": "Q_C01_2",
+    "clause_group": "C01",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C02_1_aa9ebf",
+    "run_id": "dev_normal",
+    "question_id": "Q_C02_1",
+    "clause_group": "C02",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C02_2_0e29dd",
+    "run_id": "dev_normal",
+    "question_id": "Q_C02_2",
+    "clause_group": "C02",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C07_1_964c8c",
+    "run_id": "dev_normal",
+    "question_id": "Q_C07_1",
+    "clause_group": "C07",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C07_2_733692",
+    "run_id": "dev_normal",
+    "question_id": "Q_C07_2",
+    "clause_group": "C07",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C08_1_ad34f4",
+    "run_id": "dev_normal",
+    "question_id": "Q_C08_1",
+    "clause_group": "C08",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C08_2_eef334",
+    "run_id": "dev_normal",
+    "question_id": "Q_C08_2",
+    "clause_group": "C08",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C09_1_8aef7d",
+    "run_id": "dev_normal",
+    "question_id": "Q_C09_1",
+    "clause_group": "C09",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_normal_Q_C09_2_ca2fc9",
+    "run_id": "dev_normal",
+    "question_id": "Q_C09_2",
+    "clause_group": "C09",
+    "split": "dev",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_fault_stale_index_Q_C01_1_6003d4",
+    "run_id": "dev_fault_stale_index",
+    "question_id": "Q_C01_1",
+    "clause_group": "C01",
+    "split": "dev",
+    "fault_type": "stale_index",
+    "fault_stage": "index_version",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_fault_stale_index_Q_C01_2_9dd099",
+    "run_id": "dev_fault_stale_index",
+    "question_id": "Q_C01_2",
+    "clause_group": "C01",
+    "split": "dev",
+    "fault_type": "stale_index",
+    "fault_stage": "index_version",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_fault_stale_index_Q_C02_1_818fad",
+    "run_id": "dev_fault_stale_index",
+    "question_id": "Q_C02_1",
+    "clause_group": "C02",
+    "split": "dev",
+    "fault_type": "stale_index",
+    "fault_stage": "index_version",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_fault_context_drop_Q_C01_1_88dacd",
+    "run_id": "dev_fault_context_drop",
+    "question_id": "Q_C01_1",
+    "clause_group": "C01",
+    "split": "dev",
+    "fault_type": "context_drop",
+    "fault_stage": "context_selection",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_fault_context_drop_Q_C01_2_24844c",
+    "run_id": "dev_fault_context_drop",
+    "question_id": "Q_C01_2",
+    "clause_group": "C01",
+    "split": "dev",
+    "fault_type": "context_drop",
+    "fault_stage": "context_selection",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_fault_context_drop_Q_C02_1_e0f305",
+    "run_id": "dev_fault_context_drop",
+    "question_id": "Q_C02_1",
+    "clause_group": "C02",
+    "split": "dev",
+    "fault_type": "context_drop",
+    "fault_stage": "context_selection",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_dev_fault_generation_stale_Q_C01_1_5a9132",
+    "run_id": "dev_fault_generation_stale",
+    "question_id": "Q_C01_1",
+    "clause_group": "C01",
+    "split": "dev",
+    "fault_type": "generation_stale",
+    "fault_stage": "generation",
+    "output_replaced_flag": true
+  },
+  {
+    "request_id": "req_dev_fault_generation_stale_Q_C01_2_4144bd",
+    "run_id": "dev_fault_generation_stale",
+    "question_id": "Q_C01_2",
+    "clause_group": "C01",
+    "split": "dev",
+    "fault_type": "generation_stale",
+    "fault_stage": "generation",
+    "output_replaced_flag": true
+  },
+  {
+    "request_id": "req_dev_fault_generation_stale_Q_C02_1_9570dc",
+    "run_id": "dev_fault_generation_stale",
+    "question_id": "Q_C02_1",
+    "clause_group": "C02",
+    "split": "dev",
+    "fault_type": "generation_stale",
+    "fault_stage": "generation",
+    "output_replaced_flag": true
+  },
+  {
+    "request_id": "req_test_normal_Q_C04_1_c36dc7",
+    "run_id": "test_normal",
+    "question_id": "Q_C04_1",
+    "clause_group": "C04",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C04_2_463569",
+    "run_id": "test_normal",
+    "question_id": "Q_C04_2",
+    "clause_group": "C04",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C05_1_92655e",
+    "run_id": "test_normal",
+    "question_id": "Q_C05_1",
+    "clause_group": "C05",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C05_2_09c4c4",
+    "run_id": "test_normal",
+    "question_id": "Q_C05_2",
+    "clause_group": "C05",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C10_1_3ea416",
+    "run_id": "test_normal",
+    "question_id": "Q_C10_1",
+    "clause_group": "C10",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C10_2_cf3974",
+    "run_id": "test_normal",
+    "question_id": "Q_C10_2",
+    "clause_group": "C10",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C11_1_1a1852",
+    "run_id": "test_normal",
+    "question_id": "Q_C11_1",
+    "clause_group": "C11",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C11_2_51cd74",
+    "run_id": "test_normal",
+    "question_id": "Q_C11_2",
+    "clause_group": "C11",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C12_1_7e4c9b",
+    "run_id": "test_normal",
+    "question_id": "Q_C12_1",
+    "clause_group": "C12",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_normal_Q_C12_2_a3a9ae",
+    "run_id": "test_normal",
+    "question_id": "Q_C12_2",
+    "clause_group": "C12",
+    "split": "test",
+    "fault_type": "normal",
+    "fault_stage": "none",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_fault_stale_index_Q_C04_1_f2ef51",
+    "run_id": "test_fault_stale_index",
+    "question_id": "Q_C04_1",
+    "clause_group": "C04",
+    "split": "test",
+    "fault_type": "stale_index",
+    "fault_stage": "index_version",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_fault_stale_index_Q_C04_2_3aeaa8",
+    "run_id": "test_fault_stale_index",
+    "question_id": "Q_C04_2",
+    "clause_group": "C04",
+    "split": "test",
+    "fault_type": "stale_index",
+    "fault_stage": "index_version",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_fault_stale_index_Q_C05_1_1bea3a",
+    "run_id": "test_fault_stale_index",
+    "question_id": "Q_C05_1",
+    "clause_group": "C05",
+    "split": "test",
+    "fault_type": "stale_index",
+    "fault_stage": "index_version",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_fault_context_drop_Q_C04_1_60f78e",
+    "run_id": "test_fault_context_drop",
+    "question_id": "Q_C04_1",
+    "clause_group": "C04",
+    "split": "test",
+    "fault_type": "context_drop",
+    "fault_stage": "context_selection",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_fault_context_drop_Q_C04_2_d2d6f4",
+    "run_id": "test_fault_context_drop",
+    "question_id": "Q_C04_2",
+    "clause_group": "C04",
+    "split": "test",
+    "fault_type": "context_drop",
+    "fault_stage": "context_selection",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_fault_context_drop_Q_C05_1_df83da",
+    "run_id": "test_fault_context_drop",
+    "question_id": "Q_C05_1",
+    "clause_group": "C05",
+    "split": "test",
+    "fault_type": "context_drop",
+    "fault_stage": "context_selection",
+    "output_replaced_flag": false
+  },
+  {
+    "request_id": "req_test_fault_generation_stale_Q_C04_1_5655c6",
+    "run_id": "test_fault_generation_stale",
+    "question_id": "Q_C04_1",
+    "clause_group": "C04",
+    "split": "test",
+    "fault_type": "generation_stale",
+    "fault_stage": "generation",
+    "output_replaced_flag": true
+  },
+  {
+    "request_id": "req_test_fault_generation_stale_Q_C04_2_92c352",
+    "run_id": "test_fault_generation_stale",
+    "question_id": "Q_C04_2",
+    "clause_group": "C04",
+    "split": "test",
+    "fault_type": "generation_stale",
+    "fault_stage": "generation",
+    "output_replaced_flag": true
+  },
+  {
+    "request_id": "req_test_fault_generation_stale_Q_C05_1_d65e11",
+    "run_id": "test_fault_generation_stale",
+    "question_id": "Q_C05_1",
+    "clause_group": "C05",
+    "split": "test",
+    "fault_type": "generation_stale",
+    "fault_stage": "generation",
+    "output_replaced_flag": true
+  }
+]

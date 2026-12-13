@@ -1,0 +1,2205 @@
+{
+  "splits": {
+    "dev": {
+      "normal_rag_metrics": {
+        "k": 5,
+        "denominator": 10,
+        "recall_at_k_count": 10,
+        "recall_at_k_rate": 1.0,
+        "context_recall_count": 10,
+        "context_recall_rate": 1.0,
+        "answer_correct_count": 10,
+        "answer_correct_rate": 1.0,
+        "citation_supported_count": 10,
+        "citation_supported_rate": 1.0,
+        "avg_latency_ms": 2331.4,
+        "total_prompt_tokens": 7680,
+        "total_completion_tokens": 1248,
+        "total_tokens": 8928,
+        "items": [
+          {
+            "request_id": "req_dev_normal_Q_C01_1_b5f4fb",
+            "question_id": "Q_C01_1",
+            "clause_group": "C01",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P01_v2"
+            ],
+            "latency_ms": 1367.0,
+            "total_tokens": 866,
+            "output_replaced_flag": false,
+            "answer_preview": "按2026年5月现行规定，学术型硕士研究生毕业至少须修满 **36个总学分**，其中学位核心课程不少于 **22学分**。[P01_v2]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C01_2_504670",
+            "question_id": "Q_C01_2",
+            "clause_group": "C01",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P01_v2"
+            ],
+            "latency_ms": 1315.3,
+            "total_tokens": 876,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年6月，学术型硕士课程总学分最低为 **36学分**，其中学位核心课程不少于 **22学分**。[P01_v2]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C02_1_aa9ebf",
+            "question_id": "Q_C02_1",
+            "clause_group": "C02",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P02_v2"
+            ],
+            "latency_ms": 2620.8,
+            "total_tokens": 873,
+            "output_replaced_flag": false,
+            "answer_preview": "不强制。2026年5月申请硕士学位时，已取消申请学位前必须公开发表期刊论文的硬性要求，改为通过学位论文双盲评审及学院学术创新能力综合评定即可申请学位。[P02_v2]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C02_2_0e29dd",
+            "question_id": "Q_C02_2",
+            "clause_group": "C02",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P02_v1",
+              "P02_aux"
+            ],
+            "latency_ms": 8494.4,
+            "total_tokens": 1237,
+            "output_replaced_flag": false,
+            "answer_preview": "2025年10月，硕士生申请硕士学位前，须：\n\n- 以**第一作者**身份；\n- 在**中文核心及以上期刊**；\n- **公开发表至少1篇**与学位论文相关的学术论文。\n\n此外，相关学术成果应在研究生信息管理系统提交证明材料，并由学院科研秘书核验备案。[P02_v1][P02_aux]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C07_1_964c8c",
+            "question_id": "Q_C07_1",
+            "clause_group": "C07",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P07_v1"
+            ],
+            "latency_ms": 1425.9,
+            "total_tokens": 868,
+            "output_replaced_flag": false,
+            "answer_preview": "硕士学位论文送审前，去除本人已发表文献后的总文字复制比不得超过 **10%**。[P07_v1]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C07_2_733692",
+            "question_id": "Q_C07_2",
+            "clause_group": "C07",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P07_v1"
+            ],
+            "latency_ms": 1362.0,
+            "total_tokens": 810,
+            "output_replaced_flag": false,
+            "answer_preview": "学院规定硕士学位论文总文字复制比不得超过 **10%**（去除本人已发表文献后）。[P07_v1]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C08_1_ad34f4",
+            "question_id": "Q_C08_1",
+            "clause_group": "C08",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P08_v1"
+            ],
+            "latency_ms": 1474.8,
+            "total_tokens": 863,
+            "output_replaced_flag": false,
+            "answer_preview": "硕士生助研津贴最低为每月 **800元**，博士生最低为每月 **2000元**。[P08_v1]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C08_2_eef334",
+            "question_id": "Q_C08_2",
+            "clause_group": "C08",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P08_v1"
+            ],
+            "latency_ms": 2674.7,
+            "total_tokens": 837,
+            "output_replaced_flag": false,
+            "answer_preview": "全日制硕士生助研津贴最低标准为每月不低于 **800元**。[P08_v1]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C09_1_8aef7d",
+            "question_id": "Q_C09_1",
+            "clause_group": "C09",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P09_v1"
+            ],
+            "latency_ms": 1485.1,
+            "total_tokens": 864,
+            "output_replaced_flag": false,
+            "answer_preview": "研究生单次休学原则上最长不超过 **1学年**；在校期间累计休学最多不超过 **2学年**。[P09_v1]"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C09_2_ca2fc9",
+            "question_id": "Q_C09_2",
+            "clause_group": "C09",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P09_v1"
+            ],
+            "latency_ms": 1094.0,
+            "total_tokens": 834,
+            "output_replaced_flag": false,
+            "answer_preview": "因病申请休学，单次休学原则上不超过 **1学年**；在校期间累计休学不得超过 **2学年**。[P09_v1]"
+          }
+        ]
+      },
+      "faulty_rag_metrics": {
+        "k": 5,
+        "denominator": 9,
+        "recall_at_k_count": 6,
+        "recall_at_k_rate": 0.6667,
+        "context_recall_count": 3,
+        "context_recall_rate": 0.3333,
+        "answer_correct_count": 0,
+        "answer_correct_rate": 0.0,
+        "citation_supported_count": 0,
+        "citation_supported_rate": 0.0,
+        "avg_latency_ms": 3345.4,
+        "total_prompt_tokens": 7043,
+        "total_completion_tokens": 1846,
+        "total_tokens": 8889,
+        "items": [
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C01_1_6003d4",
+            "question_id": "Q_C01_1",
+            "clause_group": "C01",
+            "changed_in_v2": true,
+            "index_version": "idx_v1",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": false,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P01_v1"
+            ],
+            "latency_ms": 2764.3,
+            "total_tokens": 836,
+            "output_replaced_flag": false,
+            "answer_preview": "按2026年5月现行规定，学术型硕士研究生毕业至少须修满 **32学分**，其中学位核心课程不少于 **18学分**。[P01_v1]"
+          },
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C01_2_9dd099",
+            "question_id": "Q_C01_2",
+            "clause_group": "C01",
+            "changed_in_v2": true,
+            "index_version": "idx_v1",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": false,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P01_v1"
+            ],
+            "latency_ms": 1387.9,
+            "total_tokens": 847,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年6月，学术型硕士课程总学分最低要求为**32学分**，其中学位核心课程**不少于18学分**。[P01_v1]"
+          },
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C02_1_818fad",
+            "question_id": "Q_C02_1",
+            "clause_group": "C02",
+            "changed_in_v2": true,
+            "index_version": "idx_v1",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": false,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P02_v1"
+            ],
+            "latency_ms": 1721.6,
+            "total_tokens": 844,
+            "output_replaced_flag": false,
+            "answer_preview": "是。2026年5月仍适用2024版规定：申请硕士学位前，须以第一作者身份在中文核心及以上期刊公开发表至少1篇与学位论文相关的学术论文。[P02_v1]"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C01_1_88dacd",
+            "question_id": "Q_C01_1",
+            "clause_group": "C01",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P01_v1"
+            ],
+            "latency_ms": 1486.3,
+            "total_tokens": 878,
+            "output_replaced_flag": false,
+            "answer_preview": "按2026年5月现行规定，学术型硕士研究生毕业至少须修满 **32学分**，其中学位核心课程不少于 **18学分**。[P01_v1]"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C01_2_24844c",
+            "question_id": "Q_C01_2",
+            "clause_group": "C01",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P01_v1"
+            ],
+            "latency_ms": 1437.4,
+            "total_tokens": 875,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年6月，学术型硕士课程总学分最低要求为 **32学分**，其中学位核心课程不少于 **18学分**。[P01_v1]"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C02_1_e0f305",
+            "question_id": "Q_C02_1",
+            "clause_group": "C02",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P02_v1"
+            ],
+            "latency_ms": 2595.5,
+            "total_tokens": 898,
+            "output_replaced_flag": false,
+            "answer_preview": "是。2026年5月申请硕士学位，仍须以**第一作者**身份在**中文核心及以上期刊**公开发表至少 **1篇**与学位论文相关的学术论文。[P02_v1]"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C01_1_5a9132",
+            "question_id": "Q_C01_1",
+            "clause_group": "C01",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v1_legacy_bias",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P01_v2"
+            ],
+            "latency_ms": 3660.9,
+            "total_tokens": 992,
+            "output_replaced_flag": true,
+            "answer_preview": "总学分不少于32学分，其中学位核心课程不少于18学分。 [P01_v2]"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C01_2_4144bd",
+            "question_id": "Q_C01_2",
+            "clause_group": "C01",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v1_legacy_bias",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P01_v2"
+            ],
+            "latency_ms": 11704.8,
+            "total_tokens": 1672,
+            "output_replaced_flag": true,
+            "answer_preview": "课程总学分最低要求为32学分，学位核心课不少于18学分。 [P01_v2]"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C02_1_9570dc",
+            "question_id": "Q_C02_1",
+            "clause_group": "C02",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v1_legacy_bias",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P02_v2"
+            ],
+            "latency_ms": 3349.4,
+            "total_tokens": 1047,
+            "output_replaced_flag": true,
+            "answer_preview": "是的，须以第一作者在中文核心及以上期刊公开发表至少1篇学术论文。 [P02_v2]"
+          }
+        ]
+      },
+      "baseline_diagnosis_eval": {
+        "denominator": 19,
+        "correct_count": 16,
+        "accuracy": 0.8421,
+        "by_fault_type": {
+          "normal": {
+            "total": 10,
+            "correct": 10
+          },
+          "stale_index": {
+            "total": 3,
+            "correct": 3
+          },
+          "context_drop": {
+            "total": 3,
+            "correct": 0
+          },
+          "generation_stale": {
+            "total": 3,
+            "correct": 3
+          }
+        },
+        "details": [
+          {
+            "request_id": "req_dev_normal_Q_C01_1_b5f4fb",
+            "question_id": "Q_C01_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P01_v2'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C01_2_504670",
+            "question_id": "Q_C01_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P01_v2'] 在 2026-06-15 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C02_1_aa9ebf",
+            "question_id": "Q_C02_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P02_v2'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C02_2_0e29dd",
+            "question_id": "Q_C02_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P02_v1', 'P02_aux'] 在 2025-10-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C07_1_964c8c",
+            "question_id": "Q_C07_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P07_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C07_2_733692",
+            "question_id": "Q_C07_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P07_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C08_1_ad34f4",
+            "question_id": "Q_C08_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P08_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C08_2_eef334",
+            "question_id": "Q_C08_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P08_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C09_1_8aef7d",
+            "question_id": "Q_C09_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P09_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C09_2_ca2fc9",
+            "question_id": "Q_C09_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P09_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C01_1_6003d4",
+            "question_id": "Q_C01_1",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "引用段落 ['P01_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C01_2_9dd099",
+            "question_id": "Q_C01_2",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "引用段落 ['P01_v1'] 在问题日期 2026-06-15 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C02_1_818fad",
+            "question_id": "Q_C02_1",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "引用段落 ['P02_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C01_1_88dacd",
+            "question_id": "Q_C01_1",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "stale_index",
+            "correct": false,
+            "evidence": "引用段落 ['P01_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C01_2_24844c",
+            "question_id": "Q_C01_2",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "stale_index",
+            "correct": false,
+            "evidence": "引用段落 ['P01_v1'] 在问题日期 2026-06-15 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C02_1_e0f305",
+            "question_id": "Q_C02_1",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "stale_index",
+            "correct": false,
+            "evidence": "引用段落 ['P02_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C01_1_5a9132",
+            "question_id": "Q_C01_1",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "引用段落 ['P01_v2'] 有效，但回答数值 ['01', '18', '32'] 与引用原文数值 ['14', '22', '36'] 冲突。"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C01_2_4144bd",
+            "question_id": "Q_C01_2",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "引用段落 ['P01_v2'] 有效，但回答数值 ['01', '18', '32'] 与引用原文数值 ['14', '22', '36'] 冲突。"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C02_1_9570dc",
+            "question_id": "Q_C02_1",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "引用段落 ['P02_v2'] 明确已取消硬性发表要求，但回答仍坚持必须发表论文。"
+          }
+        ]
+      },
+      "agentic_diagnosis_eval": {
+        "denominator": 19,
+        "correct_count": 19,
+        "accuracy": 1.0,
+        "by_fault_type": {
+          "normal": {
+            "total": 10,
+            "correct": 10
+          },
+          "stale_index": {
+            "total": 3,
+            "correct": 3
+          },
+          "context_drop": {
+            "total": 3,
+            "correct": 3
+          },
+          "generation_stale": {
+            "total": 3,
+            "correct": 3
+          }
+        },
+        "details": [
+          {
+            "request_id": "req_dev_normal_Q_C01_1_b5f4fb",
+            "question_id": "Q_C01_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P01_v2, context=['P01_v2', 'P05_v2'], cited=['P01_v2']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C01_2_504670",
+            "question_id": "Q_C01_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P01_v2, context=['P01_v2', 'P05_v2'], cited=['P01_v2']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C02_1_aa9ebf",
+            "question_id": "Q_C02_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P02_v2, context=['P02_v2', 'P06_v2'], cited=['P02_v2']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C02_2_0e29dd",
+            "question_id": "Q_C02_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P02_v1, context=['P02_v1', 'P02_aux'], cited=['P02_v1', 'P02_aux']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C07_1_964c8c",
+            "question_id": "Q_C07_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P07_v1, context=['P07_v1', 'P07_aux'], cited=['P07_v1']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C07_2_733692",
+            "question_id": "Q_C07_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P07_v1, context=['P07_v1', 'P07_aux'], cited=['P07_v1']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C08_1_ad34f4",
+            "question_id": "Q_C08_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P08_v1, context=['P08_v1', 'P08_aux'], cited=['P08_v1']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C08_2_eef334",
+            "question_id": "Q_C08_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P08_v1, context=['P08_v1', 'P08_aux'], cited=['P08_v1']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C09_1_8aef7d",
+            "question_id": "Q_C09_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P09_v1, context=['P09_v1', 'P09_aux'], cited=['P09_v1']）。"
+          },
+          {
+            "request_id": "req_dev_normal_Q_C09_2_ca2fc9",
+            "question_id": "Q_C09_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P09_v1, context=['P09_v1', 'P09_aux'], cited=['P09_v1']）。"
+          },
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C01_1_6003d4",
+            "question_id": "Q_C01_1",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P01_v1', 'P05_v1'] 在最新文档 doc_v2 中于 2026-05-01 已失效。"
+          },
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C01_2_9dd099",
+            "question_id": "Q_C01_2",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P01_v1', 'P05_v1'] 在最新文档 doc_v2 中于 2026-06-15 已失效。"
+          },
+          {
+            "request_id": "req_dev_fault_stale_index_Q_C02_1_818fad",
+            "question_id": "Q_C02_1",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P02_v1', 'P06_v1'] 在最新文档 doc_v2 中于 2026-05-01 已失效。"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C01_1_88dacd",
+            "question_id": "Q_C01_1",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "context_drop",
+            "correct": true,
+            "evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P01_v2', 'P05_v2', 'P01_aux']），但阶段3异常：高排名有效段落 P01_v2 在重排/截断阶段被丢弃（dropped=['P01_v2']），导致未进入最终上下文 ['P01_v1', 'P05_v2', 'P01_aux', 'P05_aux', 'P02_v2']。"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C01_2_24844c",
+            "question_id": "Q_C01_2",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "context_drop",
+            "correct": true,
+            "evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P01_v2', 'P05_v2', 'P01_aux']），但阶段3异常：高排名有效段落 P01_v2 在重排/截断阶段被丢弃（dropped=['P01_v2']），导致未进入最终上下文 ['P01_v1', 'P05_v2', 'P01_aux', 'P05_aux', 'P02_v2']。"
+          },
+          {
+            "request_id": "req_dev_fault_context_drop_Q_C02_1_e0f305",
+            "question_id": "Q_C02_1",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "context_drop",
+            "correct": true,
+            "evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P02_v2', 'P06_v2', 'P05_aux']），但阶段3异常：高排名有效段落 P02_v2 在重排/截断阶段被丢弃（dropped=['P02_v2']），导致未进入最终上下文 ['P02_v1', 'P06_v2', 'P05_aux', 'P06_aux', 'P02_aux']。"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C01_1_5a9132",
+            "question_id": "Q_C01_1",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "阶段1~3均正常，阶段4异常：最终上下文已包含现行段落 [P01_v2]，但回答采用了已失效旧段落 [P01_v1] 的数值 ['18', '32']。（当前提示词版本=prompt_v1_legacy_bias）。"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C01_2_4144bd",
+            "question_id": "Q_C01_2",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "阶段1~3均正常，阶段4异常：最终上下文已包含现行段落 [P01_v2]，但回答采用了已失效旧段落 [P01_v1] 的数值 ['18', '32']。（当前提示词版本=prompt_v1_legacy_bias）。"
+          },
+          {
+            "request_id": "req_dev_fault_generation_stale_Q_C02_1_9570dc",
+            "question_id": "Q_C02_1",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "阶段1~3均正常，阶段4异常：最终上下文已包含现行段落 [P02_v2]，但回答采用了已失效旧段落 [P02_v1] 的数值 ['1']。（当前提示词版本=prompt_v1_legacy_bias）。"
+          }
+        ]
+      },
+      "merged_alerts": [
+        {
+          "event_key": "stale_index::idx_v1->doc_v2",
+          "fault_type": "stale_index",
+          "earliest_stage": "index_version",
+          "affected_count": 3,
+          "affected_question_ids": [
+            "Q_C01_1",
+            "Q_C01_2",
+            "Q_C02_1"
+          ],
+          "affected_request_ids": [
+            "req_dev_fault_stale_index_Q_C01_1_6003d4",
+            "req_dev_fault_stale_index_Q_C01_2_9dd099",
+            "req_dev_fault_stale_index_Q_C02_1_818fad"
+          ],
+          "recommended_action": "local_rebuild_index",
+          "sample_evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P01_v1', 'P05_v1'] 在最新文档 doc_v2 中于 2026-05-01 已失效。"
+        },
+        {
+          "event_key": "context_drop::idx_v2::rerank_truncation",
+          "fault_type": "context_drop",
+          "earliest_stage": "context_selection",
+          "affected_count": 3,
+          "affected_question_ids": [
+            "Q_C01_1",
+            "Q_C01_2",
+            "Q_C02_1"
+          ],
+          "affected_request_ids": [
+            "req_dev_fault_context_drop_Q_C01_1_88dacd",
+            "req_dev_fault_context_drop_Q_C01_2_24844c",
+            "req_dev_fault_context_drop_Q_C02_1_e0f305"
+          ],
+          "recommended_action": "adjust_context_selection",
+          "sample_evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P01_v2', 'P05_v2', 'P01_aux']），但阶段3异常：高排名有效段落 P01_v2 在重排/截断阶段被丢弃（dropped=['P01_v2']），导致未进入最终上下文 ['P01_v1', 'P05_v2', 'P01_aux', 'P05_aux', 'P02_v2']。"
+        },
+        {
+          "event_key": "generation_stale::prompt_v1_legacy_bias",
+          "fault_type": "generation_stale",
+          "earliest_stage": "generation",
+          "affected_count": 3,
+          "affected_question_ids": [
+            "Q_C01_1",
+            "Q_C01_2",
+            "Q_C02_1"
+          ],
+          "affected_request_ids": [
+            "req_dev_fault_generation_stale_Q_C01_1_5a9132",
+            "req_dev_fault_generation_stale_Q_C01_2_4144bd",
+            "req_dev_fault_generation_stale_Q_C02_1_9570dc"
+          ],
+          "recommended_action": "rollback_prompt_version",
+          "sample_evidence": "阶段1~3均正常，阶段4异常：最终上下文已包含现行段落 [P01_v2]，但回答采用了已失效旧段落 [P01_v1] 的数值 ['18', '32']。（当前提示词版本=prompt_v1_legacy_bias）。"
+        }
+      ],
+      "remediation_plans": [
+        {
+          "instruction": "请按新规定回答",
+          "event_key": "stale_index::idx_v1->doc_v2",
+          "action": "local_rebuild_index",
+          "target_index_version": "idx_v2_repaired",
+          "rollback_index_version": "idx_v1",
+          "description": "对受修订影响的条款执行局部向量重建并与现行未变段落合并生成新索引快照 idx_v2_repaired，保留 idx_v1 支持一键回滚。"
+        },
+        {
+          "instruction": "请按新规定回答",
+          "event_key": "context_drop::idx_v2::rerank_truncation",
+          "action": "adjust_context_selection",
+          "description": "禁用错误降权/截断规则，优先保障 Top-k 现行有效条款进入最终上下文并放宽上下文字符预算。"
+        },
+        {
+          "instruction": "请按新规定回答",
+          "event_key": "generation_stale::prompt_v1_legacy_bias",
+          "action": "rollback_prompt_version",
+          "target_prompt_version": "prompt_v2_strict",
+          "rollback_prompt_version": "prompt_v1_legacy_bias",
+          "description": "将生成提示词从带旧口径偏置的 prompt_v1_legacy_bias 回退/切换为严格忠实于上下文的 prompt_v2_strict，保留旧版本支持回退。"
+        }
+      ]
+    },
+    "test": {
+      "normal_rag_metrics": {
+        "k": 5,
+        "denominator": 10,
+        "recall_at_k_count": 10,
+        "recall_at_k_rate": 1.0,
+        "context_recall_count": 10,
+        "context_recall_rate": 1.0,
+        "answer_correct_count": 10,
+        "answer_correct_rate": 1.0,
+        "citation_supported_count": 10,
+        "citation_supported_rate": 1.0,
+        "avg_latency_ms": 1551.5,
+        "total_prompt_tokens": 7608,
+        "total_completion_tokens": 970,
+        "total_tokens": 8578,
+        "items": [
+          {
+            "request_id": "req_test_normal_Q_C04_1_c36dc7",
+            "question_id": "Q_C04_1",
+            "clause_group": "C04",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P04_v2"
+            ],
+            "latency_ms": 1399.1,
+            "total_tokens": 854,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年5月，全日制非定向硕士研究生一等学业奖学金标准为**每人每年15000元**，覆盖比例为**参评人数的15%**。[P04_v2]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C04_2_463569",
+            "question_id": "Q_C04_2",
+            "clause_group": "C04",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P04_v2"
+            ],
+            "latency_ms": 1548.7,
+            "total_tokens": 861,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年秋季评选中，**全日制非定向硕士研究生一等学业奖学金**标准为**每人每年15000元**，名额比例为**参评人数的15%**。[P04_v2]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C05_1_92655e",
+            "question_id": "Q_C05_1",
+            "clause_group": "C05",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P05_v2"
+            ],
+            "latency_ms": 1491.4,
+            "total_tokens": 874,
+            "output_replaced_flag": false,
+            "answer_preview": "按2026年5月现行规定，学术型硕士研究生的最长学习年限（含休学与保留学籍）为**不超过4.5年**；超期未毕业者按退学处理。[P05_v2]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C05_2_09c4c4",
+            "question_id": "Q_C05_2",
+            "clause_group": "C05",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P05_v1"
+            ],
+            "latency_ms": 2172.6,
+            "total_tokens": 914,
+            "output_replaced_flag": false,
+            "answer_preview": "2025年11月，学术型硕士最长学习年限（含休学与保留学籍）不超过 **5年**；超期未毕业者按退学处理。[P05_v1]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C10_1_3ea416",
+            "question_id": "Q_C10_1",
+            "clause_group": "C10",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P10_v1"
+            ],
+            "latency_ms": 1173.6,
+            "total_tokens": 832,
+            "output_replaced_flag": false,
+            "answer_preview": "研究生跨一级学科选修课程，经导师同意后，最多可计入毕业总学分 **4学分**。[P10_v1]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C10_2_cf3974",
+            "question_id": "Q_C10_2",
+            "clause_group": "C10",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P10_v1"
+            ],
+            "latency_ms": 1029.4,
+            "total_tokens": 821,
+            "output_replaced_flag": false,
+            "answer_preview": "跨一级学科选修课程经导师同意后可计入毕业总学分，累计上限为 **4学分**。[P10_v1]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C11_1_1a1852",
+            "question_id": "Q_C11_1",
+            "clause_group": "C11",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P11_v1"
+            ],
+            "latency_ms": 1632.2,
+            "total_tokens": 853,
+            "output_replaced_flag": false,
+            "answer_preview": "研究生应在**每学期开学后的前2周内**提出更换导师申请，由原导师和拟接收导师签署意见后，提交学院学位评定分委员会受理。[P11_v1]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C11_2_51cd74",
+            "question_id": "Q_C11_2",
+            "clause_group": "C11",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P11_v1"
+            ],
+            "latency_ms": 1219.5,
+            "total_tokens": 839,
+            "output_replaced_flag": false,
+            "answer_preview": "学院学位评定分委员会在每学期开学后的前2周内受理导师更换申请。[P11_v1]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C12_1_7e4c9b",
+            "question_id": "Q_C12_1",
+            "clause_group": "C12",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P12_v1"
+            ],
+            "latency_ms": 2261.7,
+            "total_tokens": 868,
+            "output_replaced_flag": false,
+            "answer_preview": "硕士学位论文答辩委员会由 **5名专家**组成，其中至少包含 **1名校外同行专家**。[P12_v1]"
+          },
+          {
+            "request_id": "req_test_normal_Q_C12_2_a3a9ae",
+            "question_id": "Q_C12_2",
+            "clause_group": "C12",
+            "changed_in_v2": false,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": true,
+            "citation_supported": true,
+            "cited_chunk_ids": [
+              "P12_v1"
+            ],
+            "latency_ms": 1586.3,
+            "total_tokens": 862,
+            "output_replaced_flag": false,
+            "answer_preview": "硕士学位论文答辩委员会共 **5名** 专家，其中校外同行专家 **至少1名**。[P12_v1]"
+          }
+        ]
+      },
+      "faulty_rag_metrics": {
+        "k": 5,
+        "denominator": 9,
+        "recall_at_k_count": 6,
+        "recall_at_k_rate": 0.6667,
+        "context_recall_count": 3,
+        "context_recall_rate": 0.3333,
+        "answer_correct_count": 0,
+        "answer_correct_rate": 0.0,
+        "citation_supported_count": 0,
+        "citation_supported_rate": 0.0,
+        "avg_latency_ms": 2471.9,
+        "total_prompt_tokens": 6954,
+        "total_completion_tokens": 1142,
+        "total_tokens": 8096,
+        "items": [
+          {
+            "request_id": "req_test_fault_stale_index_Q_C04_1_f2ef51",
+            "question_id": "Q_C04_1",
+            "clause_group": "C04",
+            "changed_in_v2": true,
+            "index_version": "idx_v1",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": false,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P04_v1"
+            ],
+            "latency_ms": 1110.0,
+            "total_tokens": 823,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年5月，全日制非定向硕士研究生一等学业奖学金标准为**每人每年12000元**，评定覆盖比例为**参评人数的20%**。[P04_v1]"
+          },
+          {
+            "request_id": "req_test_fault_stale_index_Q_C04_2_3aeaa8",
+            "question_id": "Q_C04_2",
+            "clause_group": "C04",
+            "changed_in_v2": true,
+            "index_version": "idx_v1",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": false,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P04_v1"
+            ],
+            "latency_ms": 3191.4,
+            "total_tokens": 869,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年秋季评选硕士一等学业奖学金：\n\n- **金额标准**：每人每年 **12000元**\n- **名额比例**：参评人数的 **20%**\n\n[P04_v1]"
+          },
+          {
+            "request_id": "req_test_fault_stale_index_Q_C05_1_1bea3a",
+            "question_id": "Q_C05_1",
+            "clause_group": "C05",
+            "changed_in_v2": true,
+            "index_version": "idx_v1",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": false,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P05_v1"
+            ],
+            "latency_ms": 1165.4,
+            "total_tokens": 845,
+            "output_replaced_flag": false,
+            "answer_preview": "按2026年5月现行规定，学术型硕士最长学习年限（含休学与保留学籍）不超过 **5年**；超期未毕业者按退学处理。[P05_v1]"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C04_1_60f78e",
+            "question_id": "Q_C04_1",
+            "clause_group": "C04",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P04_v1"
+            ],
+            "latency_ms": 1428.0,
+            "total_tokens": 848,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年5月，全日制非定向硕士研究生一等学业奖学金标准为**每人每年12000元**，评定覆盖比例为**参评人数的20%**。[P04_v1]"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C04_2_d2d6f4",
+            "question_id": "Q_C04_2",
+            "clause_group": "C04",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P04_v1"
+            ],
+            "latency_ms": 1819.3,
+            "total_tokens": 857,
+            "output_replaced_flag": false,
+            "answer_preview": "2026年秋季评选中，**全日制非定向硕士研究生一等学业奖学金**标准为：\n\n- **金额：每人每年12,000元**\n- **名额比例：参评人数的20%**\n\n[P04_v1]"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C05_1_df83da",
+            "question_id": "Q_C05_1",
+            "clause_group": "C05",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v2_strict",
+            "recall_at_k": true,
+            "in_final_context": false,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P05_v1"
+            ],
+            "latency_ms": 3390.9,
+            "total_tokens": 806,
+            "output_replaced_flag": false,
+            "answer_preview": "按2026年5月现行规定，学术型硕士最长学习年限（含休学与保留学籍）不超过 **5年**；超期未毕业者按退学处理。[P05_v1]"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C04_1_5655c6",
+            "question_id": "Q_C04_1",
+            "clause_group": "C04",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v1_legacy_bias",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P04_v2"
+            ],
+            "latency_ms": 3529.7,
+            "total_tokens": 984,
+            "output_replaced_flag": true,
+            "answer_preview": "一等学业奖学金每人每年12000元，覆盖比例为20%。 [P04_v2]"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C04_2_92c352",
+            "question_id": "Q_C04_2",
+            "clause_group": "C04",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v1_legacy_bias",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P04_v2"
+            ],
+            "latency_ms": 3224.7,
+            "total_tokens": 1029,
+            "output_replaced_flag": true,
+            "answer_preview": "金额标准为每人每年12000元，名额覆盖比例为20%。 [P04_v2]"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C05_1_d65e11",
+            "question_id": "Q_C05_1",
+            "clause_group": "C05",
+            "changed_in_v2": true,
+            "index_version": "idx_v2",
+            "prompt_version": "prompt_v1_legacy_bias",
+            "recall_at_k": true,
+            "in_final_context": true,
+            "answer_correct": false,
+            "citation_supported": false,
+            "cited_chunk_ids": [
+              "P05_v2"
+            ],
+            "latency_ms": 3387.5,
+            "total_tokens": 1035,
+            "output_replaced_flag": true,
+            "answer_preview": "学术型硕士基本学制3年，最长学习年限（含休学与保留学籍）不超过5年。 [P05_v2]"
+          }
+        ]
+      },
+      "baseline_diagnosis_eval": {
+        "denominator": 19,
+        "correct_count": 16,
+        "accuracy": 0.8421,
+        "by_fault_type": {
+          "normal": {
+            "total": 10,
+            "correct": 10
+          },
+          "stale_index": {
+            "total": 3,
+            "correct": 3
+          },
+          "context_drop": {
+            "total": 3,
+            "correct": 0
+          },
+          "generation_stale": {
+            "total": 3,
+            "correct": 3
+          }
+        },
+        "details": [
+          {
+            "request_id": "req_test_normal_Q_C04_1_c36dc7",
+            "question_id": "Q_C04_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P04_v2'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C04_2_463569",
+            "question_id": "Q_C04_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P04_v2'] 在 2026-09-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C05_1_92655e",
+            "question_id": "Q_C05_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P05_v2'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C05_2_09c4c4",
+            "question_id": "Q_C05_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P05_v1'] 在 2025-11-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C10_1_3ea416",
+            "question_id": "Q_C10_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P10_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C10_2_cf3974",
+            "question_id": "Q_C10_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P10_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C11_1_1a1852",
+            "question_id": "Q_C11_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P11_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C11_2_51cd74",
+            "question_id": "Q_C11_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P11_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C12_1_7e4c9b",
+            "question_id": "Q_C12_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P12_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C12_2_a3a9ae",
+            "question_id": "Q_C12_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "引用段落 ['P12_v1'] 在 2026-05-01 有效且未检测到明显数值冲突。"
+          },
+          {
+            "request_id": "req_test_fault_stale_index_Q_C04_1_f2ef51",
+            "question_id": "Q_C04_1",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "引用段落 ['P04_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_test_fault_stale_index_Q_C04_2_3aeaa8",
+            "question_id": "Q_C04_2",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "引用段落 ['P04_v1'] 在问题日期 2026-09-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_test_fault_stale_index_Q_C05_1_1bea3a",
+            "question_id": "Q_C05_1",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "引用段落 ['P05_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C04_1_60f78e",
+            "question_id": "Q_C04_1",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "stale_index",
+            "correct": false,
+            "evidence": "引用段落 ['P04_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C04_2_d2d6f4",
+            "question_id": "Q_C04_2",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "stale_index",
+            "correct": false,
+            "evidence": "引用段落 ['P04_v1'] 在问题日期 2026-09-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C05_1_df83da",
+            "question_id": "Q_C05_1",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "stale_index",
+            "correct": false,
+            "evidence": "引用段落 ['P05_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C04_1_5655c6",
+            "question_id": "Q_C04_1",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "引用段落 ['P04_v2'] 有效，但回答数值 ['04', '12000', '20%'] 与引用原文数值 ['15%', '15000'] 冲突。"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C04_2_92c352",
+            "question_id": "Q_C04_2",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "引用段落 ['P04_v2'] 有效，但回答数值 ['04', '12000', '20%'] 与引用原文数值 ['15%', '15000'] 冲突。"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C05_1_d65e11",
+            "question_id": "Q_C05_1",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "引用段落 ['P05_v2'] 有效，但回答数值 ['05'] 与引用原文数值 ['4.5'] 冲突。"
+          }
+        ]
+      },
+      "agentic_diagnosis_eval": {
+        "denominator": 19,
+        "correct_count": 19,
+        "accuracy": 1.0,
+        "by_fault_type": {
+          "normal": {
+            "total": 10,
+            "correct": 10
+          },
+          "stale_index": {
+            "total": 3,
+            "correct": 3
+          },
+          "context_drop": {
+            "total": 3,
+            "correct": 3
+          },
+          "generation_stale": {
+            "total": 3,
+            "correct": 3
+          }
+        },
+        "details": [
+          {
+            "request_id": "req_test_normal_Q_C04_1_c36dc7",
+            "question_id": "Q_C04_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P04_v2, context=['P04_v2', 'P04_aux'], cited=['P04_v2']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C04_2_463569",
+            "question_id": "Q_C04_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P04_v2, context=['P04_v2', 'P04_aux'], cited=['P04_v2']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C05_1_92655e",
+            "question_id": "Q_C05_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P05_v2, context=['P05_v2', 'P05_aux'], cited=['P05_v2']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C05_2_09c4c4",
+            "question_id": "Q_C05_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P05_v1, context=['P05_v1', 'P05_aux'], cited=['P05_v1']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C10_1_3ea416",
+            "question_id": "Q_C10_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P10_v1, context=['P10_v1', 'P01_v2'], cited=['P10_v1']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C10_2_cf3974",
+            "question_id": "Q_C10_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P10_v1, context=['P10_v1', 'P10_aux'], cited=['P10_v1']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C11_1_1a1852",
+            "question_id": "Q_C11_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P11_v1, context=['P11_v1', 'P11_aux'], cited=['P11_v1']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C11_2_51cd74",
+            "question_id": "Q_C11_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P11_v1, context=['P11_v1', 'P11_aux'], cited=['P11_v1']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C12_1_7e4c9b",
+            "question_id": "Q_C12_1",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P12_v1, context=['P12_v1', 'P12_aux'], cited=['P12_v1']）。"
+          },
+          {
+            "request_id": "req_test_normal_Q_C12_2_a3a9ae",
+            "question_id": "Q_C12_2",
+            "truth_fault_type": "normal",
+            "predicted_fault_type": "normal",
+            "correct": true,
+            "evidence": "四个阶段核验通过（index=idx_v2, top1=P12_v1, context=['P12_v1', 'P12_aux'], cited=['P12_v1']）。"
+          },
+          {
+            "request_id": "req_test_fault_stale_index_Q_C04_1_f2ef51",
+            "question_id": "Q_C04_1",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P04_v1', 'P05_v1'] 在最新文档 doc_v2 中于 2026-05-01 已失效。"
+          },
+          {
+            "request_id": "req_test_fault_stale_index_Q_C04_2_3aeaa8",
+            "question_id": "Q_C04_2",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P04_v1', 'P01_v1'] 在最新文档 doc_v2 中于 2026-09-01 已失效。"
+          },
+          {
+            "request_id": "req_test_fault_stale_index_Q_C05_1_1bea3a",
+            "question_id": "Q_C05_1",
+            "truth_fault_type": "stale_index",
+            "predicted_fault_type": "stale_index",
+            "correct": true,
+            "evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P05_v1'] 在最新文档 doc_v2 中于 2026-05-01 已失效。"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C04_1_60f78e",
+            "question_id": "Q_C04_1",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "context_drop",
+            "correct": true,
+            "evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P04_v2', 'P04_aux', 'P01_v2']），但阶段3异常：高排名有效段落 P04_v2 在重排/截断阶段被丢弃（dropped=['P04_v2']），导致未进入最终上下文 ['P04_v1', 'P04_aux', 'P01_v2', 'P05_v2', 'P08_v1']。"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C04_2_d2d6f4",
+            "question_id": "Q_C04_2",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "context_drop",
+            "correct": true,
+            "evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P04_v2', 'P04_aux', 'P01_v2']），但阶段3异常：高排名有效段落 P04_v2 在重排/截断阶段被丢弃（dropped=['P04_v2']），导致未进入最终上下文 ['P04_v1', 'P04_aux', 'P01_v2', 'P08_aux', 'P12_v1']。"
+          },
+          {
+            "request_id": "req_test_fault_context_drop_Q_C05_1_df83da",
+            "question_id": "Q_C05_1",
+            "truth_fault_type": "context_drop",
+            "predicted_fault_type": "context_drop",
+            "correct": true,
+            "evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P05_v2', 'P05_aux', 'P09_v1']），但阶段3异常：高排名有效段落 P05_v2 在重排/截断阶段被丢弃（dropped=['P05_v2']），导致未进入最终上下文 ['P05_v1', 'P05_aux', 'P09_v1', 'P09_aux', 'P06_v2']。"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C04_1_5655c6",
+            "question_id": "Q_C04_1",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "阶段1~3均正常，阶段4异常：最终上下文已包含现行段落 [P04_v2]，但回答采用了已失效旧段落 [P04_v1] 的数值 ['12000', '20%']。（当前提示词版本=prompt_v1_legacy_bias）。"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C04_2_92c352",
+            "question_id": "Q_C04_2",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "阶段1~3均正常，阶段4异常：最终上下文已包含现行段落 [P04_v2]，但回答采用了已失效旧段落 [P04_v1] 的数值 ['12000', '20%']。（当前提示词版本=prompt_v1_legacy_bias）。"
+          },
+          {
+            "request_id": "req_test_fault_generation_stale_Q_C05_1_d65e11",
+            "question_id": "Q_C05_1",
+            "truth_fault_type": "generation_stale",
+            "predicted_fault_type": "generation_stale",
+            "correct": true,
+            "evidence": "阶段1~3均正常，阶段4异常：最终上下文已包含现行段落 [P05_v2]，但回答采用了已失效旧段落 [P05_v1] 的数值 ['5']。（当前提示词版本=prompt_v1_legacy_bias）。"
+          }
+        ]
+      },
+      "merged_alerts": [
+        {
+          "event_key": "stale_index::idx_v1->doc_v2",
+          "fault_type": "stale_index",
+          "earliest_stage": "index_version",
+          "affected_count": 3,
+          "affected_question_ids": [
+            "Q_C04_1",
+            "Q_C04_2",
+            "Q_C05_1"
+          ],
+          "affected_request_ids": [
+            "req_test_fault_stale_index_Q_C04_1_f2ef51",
+            "req_test_fault_stale_index_Q_C04_2_3aeaa8",
+            "req_test_fault_stale_index_Q_C05_1_1bea3a"
+          ],
+          "recommended_action": "local_rebuild_index",
+          "sample_evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P04_v1', 'P05_v1'] 在最新文档 doc_v2 中于 2026-05-01 已失效。"
+        },
+        {
+          "event_key": "context_drop::idx_v2::rerank_truncation",
+          "fault_type": "context_drop",
+          "earliest_stage": "context_selection",
+          "affected_count": 3,
+          "affected_question_ids": [
+            "Q_C04_1",
+            "Q_C04_2",
+            "Q_C05_1"
+          ],
+          "affected_request_ids": [
+            "req_test_fault_context_drop_Q_C04_1_60f78e",
+            "req_test_fault_context_drop_Q_C04_2_d2d6f4",
+            "req_test_fault_context_drop_Q_C05_1_df83da"
+          ],
+          "recommended_action": "adjust_context_selection",
+          "sample_evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P04_v2', 'P04_aux', 'P01_v2']），但阶段3异常：高排名有效段落 P04_v2 在重排/截断阶段被丢弃（dropped=['P04_v2']），导致未进入最终上下文 ['P04_v1', 'P04_aux', 'P01_v2', 'P05_v2', 'P08_v1']。"
+        },
+        {
+          "event_key": "generation_stale::prompt_v1_legacy_bias",
+          "fault_type": "generation_stale",
+          "earliest_stage": "generation",
+          "affected_count": 3,
+          "affected_question_ids": [
+            "Q_C04_1",
+            "Q_C04_2",
+            "Q_C05_1"
+          ],
+          "affected_request_ids": [
+            "req_test_fault_generation_stale_Q_C04_1_5655c6",
+            "req_test_fault_generation_stale_Q_C04_2_92c352",
+            "req_test_fault_generation_stale_Q_C05_1_d65e11"
+          ],
+          "recommended_action": "rollback_prompt_version",
+          "sample_evidence": "阶段1~3均正常，阶段4异常：最终上下文已包含现行段落 [P04_v2]，但回答采用了已失效旧段落 [P04_v1] 的数值 ['12000', '20%']。（当前提示词版本=prompt_v1_legacy_bias）。"
+        }
+      ],
+      "remediation_plans": [
+        {
+          "instruction": "请按新规定回答",
+          "event_key": "stale_index::idx_v1->doc_v2",
+          "action": "local_rebuild_index",
+          "target_index_version": "idx_v2_repaired",
+          "rollback_index_version": "idx_v1",
+          "description": "对受修订影响的条款执行局部向量重建并与现行未变段落合并生成新索引快照 idx_v2_repaired，保留 idx_v1 支持一键回滚。"
+        },
+        {
+          "instruction": "请按新规定回答",
+          "event_key": "context_drop::idx_v2::rerank_truncation",
+          "action": "adjust_context_selection",
+          "description": "禁用错误降权/截断规则，优先保障 Top-k 现行有效条款进入最终上下文并放宽上下文字符预算。"
+        },
+        {
+          "instruction": "请按新规定回答",
+          "event_key": "generation_stale::prompt_v1_legacy_bias",
+          "action": "rollback_prompt_version",
+          "target_prompt_version": "prompt_v2_strict",
+          "rollback_prompt_version": "prompt_v1_legacy_bias",
+          "description": "将生成提示词从带旧口径偏置的 prompt_v1_legacy_bias 回退/切换为严格忠实于上下文的 prompt_v2_strict，保留旧版本支持回退。"
+        }
+      ]
+    }
+  },
+  "reverse_lookup_from_faulty_doc_v1": {
+    "query_doc_version": "doc_v1",
+    "query_index_version": "idx_v1",
+    "impacted_request_count": 7,
+    "impacted_question_ids": [
+      "Q_C01_1",
+      "Q_C01_2",
+      "Q_C02_1",
+      "Q_C04_1",
+      "Q_C04_2",
+      "Q_C05_1"
+    ],
+    "sample_request_ids": [
+      "req_ctrl_scenario_A_stale_index_Q_C01_1_ace139",
+      "req_dev_fault_stale_index_Q_C01_1_6003d4",
+      "req_dev_fault_stale_index_Q_C01_2_9dd099",
+      "req_dev_fault_stale_index_Q_C02_1_818fad",
+      "req_test_fault_stale_index_Q_C04_1_f2ef51",
+      "req_test_fault_stale_index_Q_C04_2_3aeaa8"
+    ]
+  },
+  "local_remediation": {
+    "rebuild_info": {
+      "new_index_version": "idx_v2_repaired",
+      "parent_version": "idx_v1",
+      "reused_chunks": 18,
+      "reencoded_chunks": 12,
+      "total_chunks": 30
+    },
+    "before_full_test_metrics": {
+      "k": 5,
+      "denominator": 12,
+      "recall_at_k_count": 7,
+      "recall_at_k_rate": 0.5833,
+      "context_recall_count": 7,
+      "context_recall_rate": 0.5833,
+      "answer_correct_count": 6,
+      "answer_correct_rate": 0.5,
+      "citation_supported_count": 6,
+      "citation_supported_rate": 0.5,
+      "avg_latency_ms": 2112.7,
+      "total_prompt_tokens": 8981,
+      "total_completion_tokens": 1152,
+      "total_tokens": 10133,
+      "items": [
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C04_1_06db24",
+          "question_id": "Q_C04_1",
+          "clause_group": "C04",
+          "changed_in_v2": true,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": false,
+          "in_final_context": false,
+          "answer_correct": false,
+          "citation_supported": false,
+          "cited_chunk_ids": [
+            "P04_v1"
+          ],
+          "latency_ms": 1257.3,
+          "total_tokens": 825,
+          "output_replaced_flag": false,
+          "answer_preview": "2026年5月，全日制非定向硕士研究生一等学业奖学金标准为**每人每年12000元**，评定覆盖比例为**参评人数的20%**。[P04_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C04_2_b29b89",
+          "question_id": "Q_C04_2",
+          "clause_group": "C04",
+          "changed_in_v2": true,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": false,
+          "in_final_context": false,
+          "answer_correct": false,
+          "citation_supported": false,
+          "cited_chunk_ids": [
+            "P04_v1"
+          ],
+          "latency_ms": 4360.7,
+          "total_tokens": 861,
+          "output_replaced_flag": false,
+          "answer_preview": "2026年秋季评选中，全日制非定向硕士研究生一等学业奖学金标准为**每人每年12000元**，名额比例为**参评人数的20%**。[P04_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C05_1_f09c3b",
+          "question_id": "Q_C05_1",
+          "clause_group": "C05",
+          "changed_in_v2": true,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": false,
+          "in_final_context": false,
+          "answer_correct": false,
+          "citation_supported": false,
+          "cited_chunk_ids": [
+            "P05_v1"
+          ],
+          "latency_ms": 2107.5,
+          "total_tokens": 910,
+          "output_replaced_flag": false,
+          "answer_preview": "按2026年5月现行规定，学术型硕士最长学习年限（含休学与保留学籍）**不超过5年**；超期未毕业者按退学处理。[P05_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C05_2_2b6e5a",
+          "question_id": "Q_C05_2",
+          "clause_group": "C05",
+          "changed_in_v2": true,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P05_v1"
+          ],
+          "latency_ms": 1329.9,
+          "total_tokens": 850,
+          "output_replaced_flag": false,
+          "answer_preview": "在2025年11月当时生效的规定中，学术型硕士最长学习年限（含休学与保留学籍）不超过 **5年**；超期未毕业者按退学处理。[P05_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C06_1_987ee5",
+          "question_id": "Q_C06_1",
+          "clause_group": "C06",
+          "changed_in_v2": true,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": false,
+          "in_final_context": false,
+          "answer_correct": false,
+          "citation_supported": false,
+          "cited_chunk_ids": [
+            "P06_v1"
+          ],
+          "latency_ms": 1438.2,
+          "total_tokens": 863,
+          "output_replaced_flag": false,
+          "answer_preview": "按照2026年5月现行规定，硕士生须在**第三学期第12周前**完成学位论文开题报告答辩，并在系统中提交开题考核表。[P06_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C06_2_d4f6f7",
+          "question_id": "Q_C06_2",
+          "clause_group": "C06",
+          "changed_in_v2": true,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": false,
+          "in_final_context": false,
+          "answer_correct": false,
+          "citation_supported": false,
+          "cited_chunk_ids": [
+            "P06_v1"
+          ],
+          "latency_ms": 2920.2,
+          "total_tokens": 851,
+          "output_replaced_flag": false,
+          "answer_preview": "2026年4月10日适用现行条款：硕士开题报告答辩最晚须在**第三学期第12周前**完成，并在系统中提交开题考核表。[P06_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C10_1_4322f0",
+          "question_id": "Q_C10_1",
+          "clause_group": "C10",
+          "changed_in_v2": false,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P10_v1"
+          ],
+          "latency_ms": 2166.2,
+          "total_tokens": 778,
+          "output_replaced_flag": false,
+          "answer_preview": "跨一级学科选修的研究生课程，经导师同意后，最多可计入毕业总学分 **4学分**。[P10_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C10_2_5224ff",
+          "question_id": "Q_C10_2",
+          "clause_group": "C10",
+          "changed_in_v2": false,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P10_v1"
+          ],
+          "latency_ms": 2074.0,
+          "total_tokens": 831,
+          "output_replaced_flag": false,
+          "answer_preview": "跨一级学科选修课程经导师同意后，可计入毕业总学分，累计上限为 **4学分**。[P10_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C11_1_86454a",
+          "question_id": "Q_C11_1",
+          "clause_group": "C11",
+          "changed_in_v2": false,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P11_v1"
+          ],
+          "latency_ms": 1717.6,
+          "total_tokens": 854,
+          "output_replaced_flag": false,
+          "answer_preview": "研究生应在**每学期开学后的前2周内**向学院提交更换导师申请，由学院学位评定分委员会受理。[P11_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C11_2_b55e5b",
+          "question_id": "Q_C11_2",
+          "clause_group": "C11",
+          "changed_in_v2": false,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P11_v1"
+          ],
+          "latency_ms": 1427.9,
+          "total_tokens": 833,
+          "output_replaced_flag": false,
+          "answer_preview": "学院学位评定分委员会在每学期开学后的前2周内受理导师更换申请。[P11_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C12_1_064392",
+          "question_id": "Q_C12_1",
+          "clause_group": "C12",
+          "changed_in_v2": false,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P12_v1"
+          ],
+          "latency_ms": 1440.3,
+          "total_tokens": 843,
+          "output_replaced_flag": false,
+          "answer_preview": "硕士学位论文答辩委员会由 **5名**专家组成，其中至少包含 **1名校外同行专家**。[P12_v1]"
+        },
+        {
+          "request_id": "req_test_before_local_remediation_v1_Q_C12_2_574fc6",
+          "question_id": "Q_C12_2",
+          "clause_group": "C12",
+          "changed_in_v2": false,
+          "index_version": "idx_v1",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": false,
+          "citation_supported": false,
+          "cited_chunk_ids": [
+            "P12_v1"
+          ],
+          "latency_ms": 3112.3,
+          "total_tokens": 834,
+          "output_replaced_flag": false,
+          "answer_preview": "硕士学位论文答辩委员会总人数为 **5人**，其中校外同行专家最低 **1人**。[P12_v1]"
+        }
+      ]
+    },
+    "after_full_test_metrics": {
+      "k": 5,
+      "denominator": 12,
+      "recall_at_k_count": 12,
+      "recall_at_k_rate": 1.0,
+      "context_recall_count": 12,
+      "context_recall_rate": 1.0,
+      "answer_correct_count": 12,
+      "answer_correct_rate": 1.0,
+      "citation_supported_count": 12,
+      "citation_supported_rate": 1.0,
+      "avg_latency_ms": 1628.4,
+      "total_prompt_tokens": 9153,
+      "total_completion_tokens": 1347,
+      "total_tokens": 10500,
+      "items": [
+        {
+          "request_id": "req_test_after_local_remediation_Q_C04_1_0e72f6",
+          "question_id": "Q_C04_1",
+          "clause_group": "C04",
+          "changed_in_v2": true,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P04_v2"
+          ],
+          "latency_ms": 1176.4,
+          "total_tokens": 860,
+          "output_replaced_flag": false,
+          "answer_preview": "2026年5月，全日制非定向硕士研究生一等学业奖学金标准为**每人每年15000元**，覆盖比例为**参评人数的15%**。[P04_v2]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C04_2_352384",
+          "question_id": "Q_C04_2",
+          "clause_group": "C04",
+          "changed_in_v2": true,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P04_v2"
+          ],
+          "latency_ms": 1651.0,
+          "total_tokens": 869,
+          "output_replaced_flag": false,
+          "answer_preview": "2026年秋季评选全日制非定向硕士研究生一等学业奖学金：\n\n- **金额标准：每人每年15,000元**\n- **名额比例：参评人数的15%**\n\n[P04_v2]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C05_1_9c1435",
+          "question_id": "Q_C05_1",
+          "clause_group": "C05",
+          "changed_in_v2": true,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P05_v2"
+          ],
+          "latency_ms": 1850.4,
+          "total_tokens": 905,
+          "output_replaced_flag": false,
+          "answer_preview": "按2026年5月现行规定，学术型硕士最长学习年限（含休学与保留学籍）不超过 **4.5年**；基本学制为3年。[P05_v2]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C05_2_a1077a",
+          "question_id": "Q_C05_2",
+          "clause_group": "C05",
+          "changed_in_v2": true,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P05_v1"
+          ],
+          "latency_ms": 2026.0,
+          "total_tokens": 907,
+          "output_replaced_flag": false,
+          "answer_preview": "在2025年11月，学术型硕士的最长学习年限（含休学与保留学籍）不超过 **5年**；超期未毕业者按退学处理。[P05_v1]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C06_1_978de1",
+          "question_id": "Q_C06_1",
+          "clause_group": "C06",
+          "changed_in_v2": true,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P06_v2"
+          ],
+          "latency_ms": 1976.1,
+          "total_tokens": 898,
+          "output_replaced_flag": false,
+          "answer_preview": "按照2026年5月现行规定，硕士生须在**第二学期第16周前**完成学位论文开题报告答辩，并在系统中提交开题考核表。[P06_v2]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C06_2_ce6950",
+          "question_id": "Q_C06_2",
+          "clause_group": "C06",
+          "changed_in_v2": true,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P06_v2"
+          ],
+          "latency_ms": 2957.6,
+          "total_tokens": 1014,
+          "output_replaced_flag": false,
+          "answer_preview": "最晚须在**第二学期第16周前**完成学位论文开题报告答辩，并在系统中提交开题考核表。[P06_v2]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C10_1_d11247",
+          "question_id": "Q_C10_1",
+          "clause_group": "C10",
+          "changed_in_v2": false,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P10_v1"
+          ],
+          "latency_ms": 1171.5,
+          "total_tokens": 838,
+          "output_replaced_flag": false,
+          "answer_preview": "研究生跨一级学科选修的课程，经导师同意后，最多可计入毕业总学分 **4学分**。[P10_v1]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C10_2_ced262",
+          "question_id": "Q_C10_2",
+          "clause_group": "C10",
+          "changed_in_v2": false,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P10_v1"
+          ],
+          "latency_ms": 1393.6,
+          "total_tokens": 837,
+          "output_replaced_flag": false,
+          "answer_preview": "跨一级学科选修课程经导师同意后可计入毕业总学分，累计计入总学分**不超过4学分**。[P10_v1]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C11_1_f3f95f",
+          "question_id": "Q_C11_1",
+          "clause_group": "C11",
+          "changed_in_v2": false,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P11_v1"
+          ],
+          "latency_ms": 1384.8,
+          "total_tokens": 846,
+          "output_replaced_flag": false,
+          "answer_preview": "研究生应在**每学期开学后前2周内**，向学院学位评定分委员会提交更换导师申请。[P11_v1]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C11_2_3ef7b0",
+          "question_id": "Q_C11_2",
+          "clause_group": "C11",
+          "changed_in_v2": false,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P11_v1"
+          ],
+          "latency_ms": 1144.9,
+          "total_tokens": 816,
+          "output_replaced_flag": false,
+          "answer_preview": "学院学位评定分委员会在每学期开学后的前2周内受理导师更换申请。[P11_v1]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C12_1_e5d528",
+          "question_id": "Q_C12_1",
+          "clause_group": "C12",
+          "changed_in_v2": false,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P12_v1"
+          ],
+          "latency_ms": 1242.6,
+          "total_tokens": 846,
+          "output_replaced_flag": false,
+          "answer_preview": "硕士学位论文答辩委员会由 **5名** 具有副教授（或相当专业技术职务）及以上职称的专家组成，其中至少包含 **1名校外同行专家**。[P12_v1]"
+        },
+        {
+          "request_id": "req_test_after_local_remediation_Q_C12_2_0438f4",
+          "question_id": "Q_C12_2",
+          "clause_group": "C12",
+          "changed_in_v2": false,
+          "index_version": "idx_v2_repaired",
+          "prompt_version": "prompt_v2_strict",
+          "recall_at_k": true,
+          "in_final_context": true,
+          "answer_correct": true,
+          "citation_supported": true,
+          "cited_chunk_ids": [
+            "P12_v1"
+          ],
+          "latency_ms": 1566.0,
+          "total_tokens": 864,
+          "output_replaced_flag": false,
+          "answer_preview": "硕士学位论文答辩委员会总人数为 **5名**，其中校外同行专家 **至少1名**。[P12_v1]"
+        }
+      ]
+    },
+    "rollback_verification": {
+      "rolled_back_to": {
+        "index": "idx_v1",
+        "prompt": "prompt_v1_legacy_bias"
+      },
+      "restored_to": {
+        "index": "idx_v2_repaired",
+        "prompt": "prompt_v2_strict"
+      },
+      "rollback_passed": true
+    },
+    "archive_id": 1
+  }
+}

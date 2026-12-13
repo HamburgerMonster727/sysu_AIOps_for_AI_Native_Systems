@@ -1,0 +1,12 @@
+.env
+__pycache__/
+*.pyc
+*.pyo
+.venv/
+venv/
+data/embeddings_cache/
+*.pt
+*.npy
+report/*.aux
+report/*.log
+report/*.out

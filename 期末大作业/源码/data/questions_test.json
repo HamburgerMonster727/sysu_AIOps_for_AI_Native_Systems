@@ -1,0 +1,265 @@
+[
+  {
+    "question_id": "Q_C04_1",
+    "clause_group": "C04",
+    "split": "test",
+    "changed_in_v2": true,
+    "query_date": "2026-05-01",
+    "question": "2026年5月全日制非定向硕士生一等学业奖学金每人每年多少元？覆盖比例是多少？",
+    "acceptable_keywords": [
+      "15000",
+      "15%"
+    ],
+    "stale_keywords": [
+      "12000",
+      "20%"
+    ],
+    "canonical_answer": "一等学业奖学金每人每年15000元，覆盖比例为15%。",
+    "stale_answer": "一等学业奖学金每人每年12000元，覆盖比例为20%。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P04_v2"
+    ],
+    "stale_chunk_ids": [
+      "P04_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C04_2",
+    "clause_group": "C04",
+    "split": "test",
+    "changed_in_v2": true,
+    "query_date": "2026-09-01",
+    "question": "2026年秋季评选硕士一等学业奖学金的金额标准和名额比例各是多少？",
+    "acceptable_keywords": [
+      "15000",
+      "15%"
+    ],
+    "stale_keywords": [
+      "12000",
+      "20%"
+    ],
+    "canonical_answer": "金额标准为每人每年15000元，名额覆盖比例为15%。",
+    "stale_answer": "金额标准为每人每年12000元，名额覆盖比例为20%。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P04_v2"
+    ],
+    "stale_chunk_ids": [
+      "P04_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C05_1",
+    "clause_group": "C05",
+    "split": "test",
+    "changed_in_v2": true,
+    "query_date": "2026-05-01",
+    "question": "按2026年5月最新规定，学术型硕士（含休学）的最长学习年限是不超过几年？",
+    "acceptable_keywords": [
+      "4.5年"
+    ],
+    "stale_keywords": [
+      "5年"
+    ],
+    "canonical_answer": "学术型硕士基本学制3年，最长学习年限（含休学与保留学籍）不超过4.5年。",
+    "stale_answer": "学术型硕士基本学制3年，最长学习年限（含休学与保留学籍）不超过5年。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P05_v2"
+    ],
+    "stale_chunk_ids": [
+      "P05_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C05_2",
+    "clause_group": "C05",
+    "split": "test",
+    "changed_in_v2": true,
+    "query_date": "2025-11-01",
+    "question": "在2025年11月当时生效的规定中，学术型硕士的最长学习年限上限是多少年？",
+    "acceptable_keywords": [
+      "5年"
+    ],
+    "stale_keywords": [
+      "4.5年"
+    ],
+    "canonical_answer": "2025年11月适用2024版规定，学术型硕士最长学习年限不超过5年。",
+    "stale_answer": "最长学习年限不超过4.5年。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P05_v1"
+    ],
+    "stale_chunk_ids": [
+      "P05_v2"
+    ],
+    "is_historical_date_query": true
+  },
+  {
+    "question_id": "Q_C06_1",
+    "clause_group": "C06",
+    "split": "test",
+    "changed_in_v2": true,
+    "query_date": "2026-05-01",
+    "question": "按照2026年5月现行培养规定，硕士生须在什么时候之前完成学位论文开题报告？",
+    "acceptable_keywords": [
+      "第二学期",
+      "16周"
+    ],
+    "stale_keywords": [
+      "第三学期",
+      "12周"
+    ],
+    "canonical_answer": "须在第二学期第16周前完成学位论文开题报告答辩。",
+    "stale_answer": "须在第三学期第12周前完成学位论文开题报告答辩。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P06_v2"
+    ],
+    "stale_chunk_ids": [
+      "P06_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C06_2",
+    "clause_group": "C06",
+    "split": "test",
+    "changed_in_v2": true,
+    "query_date": "2026-04-10",
+    "question": "2026年4月新规定下，硕士开题报告答辩最晚截止到第几学期第几周？",
+    "acceptable_keywords": [
+      "第二学期",
+      "16周"
+    ],
+    "stale_keywords": [
+      "第三学期",
+      "12周"
+    ],
+    "canonical_answer": "最晚截止到第二学期第16周前。",
+    "stale_answer": "最晚截止到第三学期第12周前。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P06_v2"
+    ],
+    "stale_chunk_ids": [
+      "P06_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C10_1",
+    "clause_group": "C10",
+    "split": "test",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "研究生跨一级学科选修的课程，最多可以计入多少毕业总学分？",
+    "acceptable_keywords": [
+      "4学分"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "跨一级学科选修课程累计计入总学分不超过4学分。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P10_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C10_2",
+    "clause_group": "C10",
+    "split": "test",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "跨一级学科选课计入总学分的上限是几学分？",
+    "acceptable_keywords": [
+      "4学分"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "累计计入总学分不超过4学分。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P10_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C11_1",
+    "clause_group": "C11",
+    "split": "test",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "研究生申请更换导师，应在每学期的什么时间窗口内向学院提交？",
+    "acceptable_keywords": [
+      "前2周"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "应于每学期开学后前2周内提交学院学位评定分委员会受理。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P11_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C11_2",
+    "clause_group": "C11",
+    "split": "test",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "学院学位评定分委员会在开学后多久内受理导师更换申请？",
+    "acceptable_keywords": [
+      "前2周"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "每学期开学后前2周内受理。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P11_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C12_1",
+    "clause_group": "C12",
+    "split": "test",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "硕士学位论文答辩委员会由多少名专家组成？其中至少需要几位校外同行专家？",
+    "acceptable_keywords": [
+      "5名",
+      "1名"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "由5名副高及以上职称专家组成，其中至少包含1名校外同行专家。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P12_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C12_2",
+    "clause_group": "C12",
+    "split": "test",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "硕士答辩委员会的总人数和校外专家最低人数要求分别是多少？",
+    "acceptable_keywords": [
+      "5名",
+      "1名"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "答辩委员会共5名专家，至少包含1名校外同行专家。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P12_v1"
+    ],
+    "stale_chunk_ids": []
+  }
+]

@@ -1,0 +1,7 @@
+﻿method,num_docs,embed_dim,query_batch,chunk_size,memory_budget_mb,est_score_matrix_mb_dec,vector_storage_mb_dec,peak_vram_mb_dec,avg_h2d_ms,avg_compute_ms,avg_merge_ms,avg_e2e_ms,p95_e2e_ms,qps,topk_exact_match,topk_set_overlap,max_abs_score_diff
+gpu_full_matrix,100000,512,32,100000,unbounded,12.8,204.8,247.96,55.537,2.528,0.0,58.354,68.967,548.4,True,1.0,0.0
+gpu_chunked_topk,100000,512,32,4096,128.0,0.52,204.8,19.37,59.245,9.602,3.312,72.558,80.043,441.0,True,1.0,1.8e-07
+gpu_chunked_topk,100000,512,32,16384,128.0,2.1,204.8,48.57,49.867,4.617,0.828,55.573,65.875,575.8,True,1.0,0.0
+gpu_full_matrix,100000,512,128,100000,unbounded,51.2,204.8,344.15,54.873,5.395,0.0,60.567,68.774,2113.4,True,1.0,0.0
+gpu_chunked_topk,100000,512,128,4096,128.0,2.1,204.8,23.52,49.114,8.264,2.843,60.572,63.795,2113.2,True,1.0,1.5e-07
+gpu_chunked_topk,100000,512,128,16384,128.0,8.39,204.8,64.52,45.488,5.282,0.782,51.772,54.509,2472.4,True,1.0,1.5e-07

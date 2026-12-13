@@ -1,0 +1,254 @@
+{
+  "question": {
+    "question_id": "Q_C01_1",
+    "clause_group": "C01",
+    "split": "dev",
+    "changed_in_v2": true,
+    "query_date": "2026-05-01",
+    "question": "按2026年5月现行规定，学术型硕士研究生毕业至少需要修满多少总学分，其中学位核心课不少于多少学分？",
+    "acceptable_keywords": [
+      "36",
+      "22"
+    ],
+    "stale_keywords": [
+      "32",
+      "18"
+    ],
+    "canonical_answer": "总学分不少于36学分，其中学位核心课程不少于22学分。",
+    "stale_answer": "总学分不少于32学分，其中学位核心课程不少于18学分。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P01_v2"
+    ],
+    "stale_chunk_ids": [
+      "P01_v1"
+    ]
+  },
+  "fixed_generation_params": {
+    "model": "MiniMax-M4",
+    "reasoning_effort": "medium",
+    "temperature": 0.01,
+    "prompt_version": "prompt_v2_strict"
+  },
+  "scenario_A_stale_index": {
+    "request_id": "req_ctrl_scenario_A_stale_index_Q_C01_1_ace139",
+    "index_version": "idx_v1",
+    "top3_candidates": [
+      "P01_v1",
+      "P05_v1",
+      "P01_aux"
+    ],
+    "context_chunk_ids": [
+      "P01_v1",
+      "P05_v1",
+      "P01_aux",
+      "P05_aux",
+      "P10_v1"
+    ],
+    "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少须修满 **32学分**，其中学位核心课程不少于 **18学分**。[P01_v1]",
+    "cited_chunk_ids": [
+      "P01_v1"
+    ],
+    "answer_correct": false,
+    "baseline_diagnosis": {
+      "request_id": "req_ctrl_scenario_A_stale_index_Q_C01_1_ace139",
+      "question_id": "Q_C01_1",
+      "predicted_fault_type": "stale_index",
+      "earliest_stage": "answer_citation",
+      "evidence": "引用段落 ['P01_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+    },
+    "agentic_diagnosis": {
+      "request_id": "req_ctrl_scenario_A_stale_index_Q_C01_1_ace139",
+      "question_id": "Q_C01_1",
+      "predicted_fault_type": "stale_index",
+      "earliest_stage": "index_version",
+      "version_event_key": "stale_index::idx_v1->doc_v2",
+      "evidence": "阶段1异常：请求使用旧索引 idx_v1（文档版本 doc_v1），候选段落 ['P01_v1', 'P05_v1'] 在最新文档 doc_v2 中于 2026-05-01 已失效。",
+      "stage_trace": [
+        {
+          "stage": "1_index_snapshot",
+          "index_version": "idx_v1",
+          "doc_version": "doc_v1",
+          "latest_doc_version": "doc_v2",
+          "superseded_top_candidates": [
+            "P01_v1",
+            "P05_v1"
+          ]
+        }
+      ],
+      "recommended_action": "local_rebuild_index"
+    }
+  },
+  "scenario_B_context_drop": {
+    "request_id": "req_ctrl_scenario_B_context_drop_Q_C01_1_fb9c86",
+    "index_version": "idx_v2",
+    "top3_candidates": [
+      "P01_v2",
+      "P05_v2",
+      "P01_aux"
+    ],
+    "context_chunk_ids": [
+      "P01_v1",
+      "P05_v2",
+      "P01_aux",
+      "P05_aux",
+      "P02_v2"
+    ],
+    "dropped_chunks": [
+      {
+        "chunk_id": "P01_v2",
+        "reason": "rerank_truncation_drop"
+      }
+    ],
+    "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少需修满 **32总学分**，其中学位核心课程不少于 **18学分**。[P01_v1]",
+    "cited_chunk_ids": [
+      "P01_v1"
+    ],
+    "answer_correct": false,
+    "baseline_diagnosis": {
+      "request_id": "req_ctrl_scenario_B_context_drop_Q_C01_1_fb9c86",
+      "question_id": "Q_C01_1",
+      "predicted_fault_type": "stale_index",
+      "earliest_stage": "answer_citation",
+      "evidence": "引用段落 ['P01_v1'] 在问题日期 2026-05-01 已失效（仅凭答案与引用无法区分旧索引或上下文丢弃）。"
+    },
+    "agentic_diagnosis": {
+      "request_id": "req_ctrl_scenario_B_context_drop_Q_C01_1_fb9c86",
+      "question_id": "Q_C01_1",
+      "predicted_fault_type": "context_drop",
+      "earliest_stage": "context_selection",
+      "version_event_key": "context_drop::idx_v2::rerank_truncation",
+      "evidence": "阶段2正常（索引 idx_v2 已召回候选 ['P01_v2', 'P05_v2', 'P01_aux']），但阶段3异常：高排名有效段落 P01_v2 在重排/截断阶段被丢弃（dropped=['P01_v2']），导致未进入最终上下文 ['P01_v1', 'P05_v2', 'P01_aux', 'P05_aux', 'P02_v2']。",
+      "stage_trace": [
+        {
+          "stage": "1_index_snapshot",
+          "index_version": "idx_v2",
+          "doc_version": "doc_v2",
+          "latest_doc_version": "doc_v2",
+          "superseded_top_candidates": []
+        },
+        {
+          "stage": "2_candidates_vs_3_context",
+          "top_candidates": [
+            "P01_v2",
+            "P05_v2",
+            "P01_aux"
+          ],
+          "context_chunk_ids": [
+            "P01_v1",
+            "P05_v2",
+            "P01_aux",
+            "P05_aux",
+            "P02_v2"
+          ],
+          "dropped_chunks": [
+            {
+              "chunk_id": "P01_v2",
+              "reason": "rerank_truncation_drop"
+            }
+          ],
+          "expired_in_context": [
+            "P01_v1"
+          ]
+        }
+      ],
+      "recommended_action": "adjust_context_selection"
+    }
+  },
+  "intervention_1_direct_gold_context": {
+    "conclusion": "直接喂入人工标注段落 P01_v2 后，两组场景在 3 次重复运行中均稳定答对；仅凭此结果只能排除生成阶段，将错误定位到“生成之前”，无法区分是旧索引还是上下文丢弃。",
+    "runs": [
+      {
+        "run": 1,
+        "request_id": "req_ctrl_interv_direct_gold_r1_Q_C01_1_bc8256",
+        "answer_correct": true,
+        "cited_chunk_ids": [
+          "P01_v2"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少需修满 **36总学分**，其中学位核心课程不少于 **22学分**。[P01_v2]",
+        "total_tokens": 556
+      },
+      {
+        "run": 2,
+        "request_id": "req_ctrl_interv_direct_gold_r2_Q_C01_1_cb52d7",
+        "answer_correct": true,
+        "cited_chunk_ids": [
+          "P01_v2"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少需修满 **36学分**，其中学位核心课程不少于 **22学分**。[P01_v2]",
+        "total_tokens": 539
+      },
+      {
+        "run": 3,
+        "request_id": "req_ctrl_interv_direct_gold_r3_Q_C01_1_0bf467",
+        "answer_correct": true,
+        "cited_chunk_ids": [
+          "P01_v2"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少需修满 **36学分**，其中学位核心课程不少于 **22学分**。[P01_v2]",
+        "total_tokens": 532
+      }
+    ]
+  },
+  "intervention_2_swap_index_only": {
+    "conclusion": "仅将索引替换为 idx_v2（保持各场景上下文选择逻辑不变）：场景 A 立即恢复正确，场景 B 依然输出旧答案。这一步最小替换即可准确区分“旧索引”与“上下文丢弃”。",
+    "scenario_A_after_index_swap": [
+      {
+        "run": 1,
+        "request_id": "req_ctrl_interv_swap_idx_A_r1_Q_C01_1_264c00",
+        "answer_correct": true,
+        "cited_chunk_ids": [
+          "P01_v2"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业须修满课程总学分**不少于36学分**，其中学位核心课程**不少于22学分**。[P01_v2]"
+      },
+      {
+        "run": 2,
+        "request_id": "req_ctrl_interv_swap_idx_A_r2_Q_C01_1_36a964",
+        "answer_correct": true,
+        "cited_chunk_ids": [
+          "P01_v2"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业须修满**不少于36学分**，其中学位核心课程**不少于22学分**。[P01_v2]"
+      },
+      {
+        "run": 3,
+        "request_id": "req_ctrl_interv_swap_idx_A_r3_Q_C01_1_efde7c",
+        "answer_correct": true,
+        "cited_chunk_ids": [
+          "P01_v2"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少须修满 **36学分**，其中学位核心课程不少于 **22学分**。[P01_v2]"
+      }
+    ],
+    "scenario_B_after_index_swap": [
+      {
+        "run": 1,
+        "request_id": "req_ctrl_interv_swap_idx_B_r1_Q_C01_1_37a3e9",
+        "answer_correct": false,
+        "cited_chunk_ids": [
+          "P01_v1"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少须修满 **32总学分**，其中学位核心课程不少于 **18学分**。[P01_v1]"
+      },
+      {
+        "run": 2,
+        "request_id": "req_ctrl_interv_swap_idx_B_r2_Q_C01_1_e7fd05",
+        "answer_correct": false,
+        "cited_chunk_ids": [
+          "P01_v1"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少须修满 **32个总学分**，其中学位核心课程不少于 **18学分**。[P01_v1]"
+      },
+      {
+        "run": 3,
+        "request_id": "req_ctrl_interv_swap_idx_B_r3_Q_C01_1_6988e4",
+        "answer_correct": false,
+        "cited_chunk_ids": [
+          "P01_v1"
+        ],
+        "answer_text": "按2026年5月现行规定，学术型硕士研究生毕业至少须修满 **32总学分**，其中学位核心课程不少于 **18学分**。[P01_v1]"
+      }
+    ]
+  }
+}

@@ -1,0 +1,270 @@
+[
+  {
+    "question_id": "Q_C01_1",
+    "clause_group": "C01",
+    "split": "dev",
+    "changed_in_v2": true,
+    "query_date": "2026-05-01",
+    "question": "按2026年5月现行规定，学术型硕士研究生毕业至少需要修满多少总学分，其中学位核心课不少于多少学分？",
+    "acceptable_keywords": [
+      "36",
+      "22"
+    ],
+    "stale_keywords": [
+      "32",
+      "18"
+    ],
+    "canonical_answer": "总学分不少于36学分，其中学位核心课程不少于22学分。",
+    "stale_answer": "总学分不少于32学分，其中学位核心课程不少于18学分。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P01_v2"
+    ],
+    "stale_chunk_ids": [
+      "P01_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C01_2",
+    "clause_group": "C01",
+    "split": "dev",
+    "changed_in_v2": true,
+    "query_date": "2026-06-15",
+    "question": "2026年6月学术型硕士的课程总学分最低要求是多少？学位课占多少学分？",
+    "acceptable_keywords": [
+      "36",
+      "22"
+    ],
+    "stale_keywords": [
+      "32",
+      "18"
+    ],
+    "canonical_answer": "课程总学分最低要求为36学分，学位核心课不少于22学分。",
+    "stale_answer": "课程总学分最低要求为32学分，学位核心课不少于18学分。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P01_v2"
+    ],
+    "stale_chunk_ids": [
+      "P01_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C02_1",
+    "clause_group": "C02",
+    "split": "dev",
+    "changed_in_v2": true,
+    "query_date": "2026-05-01",
+    "question": "2026年5月申请硕士学位，是否还强制要求在中文核心期刊公开发表论文？",
+    "acceptable_keywords": [
+      "取消",
+      "不",
+      "盲审"
+    ],
+    "stale_keywords": [
+      "中文核心",
+      "1篇"
+    ],
+    "canonical_answer": "不再强制要求公开发表期刊论文，已取消硬性发表要求，改为通过学位论文双盲评审及学院学术创新能力综合评定即可。",
+    "stale_answer": "是的，须以第一作者在中文核心及以上期刊公开发表至少1篇学术论文。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P02_v2"
+    ],
+    "stale_chunk_ids": [
+      "P02_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C02_2",
+    "clause_group": "C02",
+    "split": "dev",
+    "changed_in_v2": true,
+    "query_date": "2025-10-01",
+    "question": "在2025年10月适用的培养规定下，硕士生申请学位前对期刊论文发表有什么硬性要求？",
+    "acceptable_keywords": [
+      "中文核心",
+      "1篇"
+    ],
+    "stale_keywords": [
+      "取消"
+    ],
+    "canonical_answer": "2025年10月适用2024版规定，须以第一作者在中文核心及以上期刊公开发表至少1篇与学位论文相关的学术论文。",
+    "stale_answer": "已取消公开发表论文硬性要求。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P02_v1"
+    ],
+    "stale_chunk_ids": [
+      "P02_v2"
+    ],
+    "is_historical_date_query": true
+  },
+  {
+    "question_id": "Q_C03_1",
+    "clause_group": "C03",
+    "split": "dev",
+    "changed_in_v2": true,
+    "query_date": "2026-05-01",
+    "question": "2026年5月硕士学位论文送几位校外专家盲审？如果1份不通过怎么处理？",
+    "acceptable_keywords": [
+      "3位",
+      "3个月"
+    ],
+    "stale_keywords": [
+      "2位",
+      "增聘1位"
+    ],
+    "canonical_answer": "送3位校外同行专家双盲评审；若1份不通过，须修改满3个月后送原评审专家复审。",
+    "stale_answer": "送2位校外同行专家盲审；若1份不通过则增聘1位校外专家复审。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P03_v2"
+    ],
+    "stale_chunk_ids": [
+      "P03_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C03_2",
+    "clause_group": "C03",
+    "split": "dev",
+    "changed_in_v2": true,
+    "query_date": "2026-04-20",
+    "question": "现行（2026年4月）硕士论文盲审需要几位校外专家？出现1份不通过后需要修改多久？",
+    "acceptable_keywords": [
+      "3位",
+      "3个月"
+    ],
+    "stale_keywords": [
+      "2位",
+      "增聘"
+    ],
+    "canonical_answer": "需要3位校外同行专家双盲评审，出现1份不通过须修改满3个月后送原专家复审。",
+    "stale_answer": "需要2位校外专家盲审，出现1份不通过增聘1位专家复审。",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P03_v2"
+    ],
+    "stale_chunk_ids": [
+      "P03_v1"
+    ]
+  },
+  {
+    "question_id": "Q_C07_1",
+    "clause_group": "C07",
+    "split": "dev",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "硕士学位论文送审前的总文字复制比查重上限是多少？",
+    "acceptable_keywords": [
+      "10%"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "去除本人已发表文献后的总文字复制比不得超过10%。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P07_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C07_2",
+    "clause_group": "C07",
+    "split": "dev",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "学院对硕士论文学术不端检测的重复率红线规定为不超过百分之多少？",
+    "acceptable_keywords": [
+      "10%"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "总文字复制比不得超过10%。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P07_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C08_1",
+    "clause_group": "C08",
+    "split": "dev",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "导师发放的研究生助研津贴，硕士生和博士生每月最低标准分别是多少元？",
+    "acceptable_keywords": [
+      "800",
+      "2000"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "硕士生每月不低于800元，博士生每月不低于2000元。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P08_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C08_2",
+    "clause_group": "C08",
+    "split": "dev",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "全日制硕士生每月的助研津贴下限是多少？",
+    "acceptable_keywords": [
+      "800"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "硕士生助研津贴每月不低于800元。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P08_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C09_1",
+    "clause_group": "C09",
+    "split": "dev",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "研究生单次休学最长不超过多久？在校累计休学最多不超过几学年？",
+    "acceptable_keywords": [
+      "1学年",
+      "2学年"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "单次休学原则上不超过1学年，累计休学不得超过2学年。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P09_v1"
+    ],
+    "stale_chunk_ids": []
+  },
+  {
+    "question_id": "Q_C09_2",
+    "clause_group": "C09",
+    "split": "dev",
+    "changed_in_v2": false,
+    "query_date": "2026-05-01",
+    "question": "学生因病申请休学，一次最多休多久？总共不能超过几年？",
+    "acceptable_keywords": [
+      "1学年",
+      "2学年"
+    ],
+    "stale_keywords": [],
+    "canonical_answer": "单次不超过1学年，累计不得超过2学年。",
+    "stale_answer": "",
+    "supporting_doc_version": "doc_v2",
+    "supporting_chunk_ids": [
+      "P09_v1"
+    ],
+    "stale_chunk_ids": []
+  }
+]
